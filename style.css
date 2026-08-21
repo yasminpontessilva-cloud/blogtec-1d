@@ -5,8 +5,8 @@ body {
 }
 
 header {
-    background-color: #b4cbc5; /* cor de fundo */
-    color: #013005; /* cor da fonte */
+    background-color: #fafcfb; /* cor de fundo */
+    color: #fdfdfd; /* cor da fonte */
     text-align: center; /* centraliza o texto horizontalmente */
     max-width: 800px; /* define a largura máxima que o elemento pode ter */
     margin: 0 auto; /* centraliza o bloco inteiro na tela */
@@ -14,11 +14,11 @@ header {
 }
 
 h1 {
-    color: #17048f;
+    color: #4c048f;
 }
 
 main {
-    background-color: #e2e7cc;
+    background-color: #4b0077;
     color: #6700c7;
     max-width: 800px;
     margin: 0 auto;
@@ -48,8 +48,8 @@ img {
 }
 
 footer {
-    background-color: #b4cbc5; /* Mesma cor escura do texto do header para combinar */
-    color: #013005;        /* Cor da fonte branca para dar contraste e leitura */
+    background-color: #8e4fc9; /* Mesma cor escura do texto do header para combinar */
+    color: #280130;        /* Cor da fonte branca para dar contraste e leitura */
     text-align: center;     /* Centraliza o texto horizontalmente */
     max-width: 800px;       /* Mantém o mesmo alinhamento do header e do main */
     margin: 0 auto;         /* Centraliza o bloco inteiro na tela */
